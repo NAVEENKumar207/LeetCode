@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/NAVEENKumar207/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## String
@@ -27,11 +28,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/NAVEENKumar207/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## Array
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
@@ -46,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
@@ -55,4 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
