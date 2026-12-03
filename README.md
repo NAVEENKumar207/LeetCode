@@ -31,10 +31,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
@@ -43,5 +45,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
