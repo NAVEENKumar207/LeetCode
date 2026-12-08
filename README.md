@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/NAVEENKumar207/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/NAVEENKumar207/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/NAVEENKumar207/LeetCode/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/NAVEENKumar207/LeetCode/tree/master/0412-fizz-buzz) |
 | [0500-keyboard-row](https://github.com/NAVEENKumar207/LeetCode/tree/master/0500-keyboard-row) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/NAVEENKumar207/LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 ## Queue
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/NAVEENKumar207/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/NAVEENKumar207/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/NAVEENKumar207/LeetCode/tree/master/0013-roman-to-integer) |
+| [0412-fizz-buzz](https://github.com/NAVEENKumar207/LeetCode/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/NAVEENKumar207/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2169-count-operations-to-obtain-zero](https://github.com/NAVEENKumar207/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 ## Stack
@@ -170,5 +172,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/NAVEENKumar207/LeetCode/tree/master/0412-fizz-buzz) |
 | [2169-count-operations-to-obtain-zero](https://github.com/NAVEENKumar207/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 <!---LeetCode Topics End-->
