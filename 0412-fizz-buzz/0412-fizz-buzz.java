@@ -1,18 +1,18 @@
 class Solution {
     public List<String> fizzBuzz(int n) {
+        List<String> arr = new ArrayList<String>();
         String[] arr1=new String[n];
         for(int i=1;i<=n;i++){
             if((i%3==0)&&(i%5==0)){
-                arr1[i-1]="FizzBuzz";
+                arr.add("FizzBuzz");
             }else if(i%3==0){
-                arr1[i-1]="Fizz";
+                arr.add("Fizz");
             }else if(i%5==0){
-                arr1[i-1]="Buzz";
+                arr.add("Buzz");
             }else{
-                arr1[i-1]=""+i;
+                arr.add(""+i);
             }
         }
-        List<String> arr = new ArrayList<>(Arrays.asList(arr1));
         return arr;
     }
 }
