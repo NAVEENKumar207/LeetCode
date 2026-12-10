@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0141-linked-list-cycle](https://github.com/NAVEENKumar207/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/NAVEENKumar207/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/NAVEENKumar207/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/NAVEENKumar207/LeetCode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/NAVEENKumar207/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/NAVEENKumar207/LeetCode/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/NAVEENKumar207/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## Array
 |  |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/NAVEENKumar207/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/NAVEENKumar207/LeetCode/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/NAVEENKumar207/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0500-keyboard-row](https://github.com/NAVEENKumar207/LeetCode/tree/master/0500-keyboard-row) |
@@ -119,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/NAVEENKumar207/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/NAVEENKumar207/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/NAVEENKumar207/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/NAVEENKumar207/LeetCode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENKumar207/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/NAVEENKumar207/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -140,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NAVEENKumar207/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/NAVEENKumar207/LeetCode/tree/master/0229-majority-element-ii) |
 ## Prefix Sum
 |  |
 | ------- |
