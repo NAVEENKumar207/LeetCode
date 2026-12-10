@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0005-longest-palindromic-substring](https://github.com/NAVEENKumar207/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/NAVEENKumar207/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/NAVEENKumar207/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0043-multiply-strings](https://github.com/NAVEENKumar207/LeetCode/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/NAVEENKumar207/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/NAVEENKumar207/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/NAVEENKumar207/LeetCode/tree/master/0344-reverse-string) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0002-add-two-numbers](https://github.com/NAVEENKumar207/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/NAVEENKumar207/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/NAVEENKumar207/LeetCode/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/NAVEENKumar207/LeetCode/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/NAVEENKumar207/LeetCode/tree/master/0066-plus-one) |
 | [0371-sum-of-two-integers](https://github.com/NAVEENKumar207/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/NAVEENKumar207/LeetCode/tree/master/0412-fizz-buzz) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/NAVEENKumar207/LeetCode/tree/master/0043-multiply-strings) |
 | [0412-fizz-buzz](https://github.com/NAVEENKumar207/LeetCode/tree/master/0412-fizz-buzz) |
 | [2169-count-operations-to-obtain-zero](https://github.com/NAVEENKumar207/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 ## Number Theory
